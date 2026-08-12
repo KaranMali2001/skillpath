@@ -1,7 +1,8 @@
 # Submission
 
 **Live Framer link:** https://sleepy-interfaces-077899.framer.app
-**Code:** this repo (source of truth for the `CoursesSection` code component)
+**Code (repo):** https://github.com/KaranMali2001/skillpath
+**Code (gist of the component):** https://gist.github.com/KaranMali2001/40d27de58c6c23984ef1e3ba3836ad73
 **AI used:** Claude — chat link: _<paste the shared conversation link here>_
 
 ---
